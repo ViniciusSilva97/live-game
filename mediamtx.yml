@@ -1,0 +1,9 @@
+moq: false
+rtsp: false
+webrtc: false
+srt: false
+hlsVariant: mpegts
+paths:
+  ensaio:
+    source: publisher
+    overridePublisher: false
